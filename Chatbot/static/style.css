@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5; /* Light background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #333;
+}
+
+.chat-container {
+    width: 100%;
+    max-width: 500px;
+    height: 100vh;
+    background-color: #000000; /* Black background */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+}
+
+/* Header styling */
+.chat-header {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.back-button, .menu-button {
+    cursor: pointer;
+}
+
+.header-info {
+    text-align: left;
+}
+
+.header-info h1 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.header-info p {
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* Language selector */
+.language-selector {
+    text-align: center;
+    margin: 10px 0;
+    padding: 0 15px;
+}
+
+#language-select {
+    background-color: #2a2a2a;
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 15px;
+    font-size: 14px;
+    cursor: pointer;
+    width: 150px;
+}
+
+/* Date indicator */
+.date-indicator {
+    text-align: center;
+    margin: 15px 0 10px;
+}
+
+.date-indicator span {
+    background-color: #2a2a2a;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+/* Disclaimer */
+.disclaimer {
+    background-color: #1a1a1a;
+    color: #aaa;
+    padding: 10px 15px;
+    margin: 0 15px 15px;
+    border-radius: 8px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.disclaimer a {
+    color: #aaa;
+    text-decoration: underline;
+}
+
+/* Chat area */
+.chat-messages {
+    flex: 1;
+    padding: 0 15px;
+    background-color: #121212;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Messages */
+.message {
+    margin-bottom: 12px;
+    padding: 12px 15px;
+    border-radius: 12px;
+    max-width: 80%;
+    font-size: 14px;
+    line-height: 1.4;
+    position: relative;
+}
+
+/* Bot messages (left, dark) */
+.bot-message {
+    background-color: #1a1a1a;
+    color: #fff;
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+}
+
+/* User messages (right, dark with accent) */
+.user-message {
+    background-color: #2a2a2a;
+    color: #fff;
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+}
+
+.message-time {
+    font-size: 10px;
+    color: #aaa;
+    position: absolute;
+    bottom: 5px;
+    right: 10px;
+}
+
+/* Suggested responses */
+.suggested-responses {
+    padding: 10px 15px;
+    background-color: #121212;
+}
+
+.suggested-response {
+    background-color: #2a2a2a;
+    color: #ccc;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.suggested-response:hover {
+    background-color: #333;
+}
+
+.suggested-response p {
+    font-size: 14px;
+}
+
+.suggested-response .material-icons {
+    color: #00e676; /* Green accent color */
+}
+
+/* Input area */
+.chat-controls {
+    display: flex;
+    justify-content: flex-end;
+    padding: 5px 10px;
+    background-color: #1a1a1a;
+}
+
+.history-btn {
+    background: none;
+    border: none;
+    color: #aaa;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s;
+}
+
+.history-btn:hover {
+    background-color: #2a2a2a;
+}
+
+.chat-input {
+    display: flex;
+    padding: 10px 15px;
+    background-color: #1a1a1a;
+    border-top: 1px solid #2a2a2a;
+    align-items: center;
+}
+
+.emoji-btn {
+    background: none;
+    border: none;
+    color: #aaa;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+#user-input {
+    flex: 1;
+    padding: 10px 15px;
+    border: none;
+    background-color: #2a2a2a;
+    border-radius: 20px;
+    outline: none;
+    font-size: 14px;
+    color: #fff;
+}
+
+#send-btn {
+    background: none;
+    border: none;
+    color: #00e676; /* Green accent color */
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+/* Material icons styling */
+.material-icons {
+    font-size: 20px;
+}
